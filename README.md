@@ -1,7 +1,7 @@
 # Federal Reserve Policy Transmission -- A VAR Analysis
 
 **Author:** Nishidhi Thulkar  
-**Date:** March 2026  
+**Date:** February 2026  
 **Status:** Complete
 
 ## Abstract
