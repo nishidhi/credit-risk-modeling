@@ -8,8 +8,6 @@ data/*.pkl
 *.egg-info/
 dist/
 build/
-.claude/
-CLAUDE.md
 venv/
 .venv/
 *.egg
